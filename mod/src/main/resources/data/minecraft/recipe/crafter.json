@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "minecraft:iron_block",
+    "Q": "minecraft:quartz",
+    "C": "minecraft:crafting_table",
+    "R": "minecraft:redstone",
+    "D": "minecraft:dropper"
+  },
+  "pattern": [
+    "III",
+    "QCQ",
+    "RDR"
+  ],
+  "result": {
+    "id": "minecraft:crafter"
+  }
+}
