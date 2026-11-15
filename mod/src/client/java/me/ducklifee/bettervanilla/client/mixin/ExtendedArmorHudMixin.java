@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(Hud.class)
 public class ExtendedArmorHudMixin {
 
-    private static final int ROWS_TO_SHOW = 3;
+    private static final int ROWS_TO_SHOW = 2;
 
     // These constants should only be changed if Minecraft's armor HUD rendering changes
     private static final int SPRITES_PER_ROW = 10;
@@ -48,7 +48,7 @@ public class ExtendedArmorHudMixin {
 
         for (int row = 0; row < ROWS_TO_SHOW; row++) {
             int rowArmor = armor - row * ARMOR_PER_ROW;
-            
+
             renderArmorRow(graphics, xLeft, baseY - row * ROW_HEIGHT, rowArmor);
         }
     }
