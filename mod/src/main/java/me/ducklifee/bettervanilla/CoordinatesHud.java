@@ -11,8 +11,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 
 /**
- * Shows a player's coordinates above their hotbar while they hold a compass.
- * Runs entirely on the server, so players do not need the mod installed.
+ * Shows the player's coordinates above their hotbar when they are holding any kind of compass.
  */
 public final class CoordinatesHud {
 
