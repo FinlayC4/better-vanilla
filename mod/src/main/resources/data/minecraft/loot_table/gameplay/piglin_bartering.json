@@ -65,19 +65,6 @@
           "type": "minecraft:item",
           "modifier": {
             "type": "minecraft:set_count",
-            "count": {
-              "type": "minecraft:uniform",
-              "max": 4,
-              "min": 2
-            }
-          },
-          "name": "minecraft:ender_pearl",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:set_count",
             "count": 1
           },
           "name": "minecraft:dried_ghast",
