@@ -35,11 +35,10 @@ public class BetterVanilla implements ModInitializer {
 
 		((RangedAttributeAccessor) Attributes.ARMOR.value()).setMaxValue(40.0);
 
-		ItemComponentModifications.register();
-		
-		makeLeavesBlocksPathfindable();
-
+		DefaultItemComponentData.register();
 		CoordinatesHud.register();
+
+		makeLeavesBlocksPathfindable();
 
 		// Add glistering melon slice after melon slice in creative menu in Food and Drinks section
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
@@ -52,8 +51,8 @@ public class BetterVanilla implements ModInitializer {
 		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}
 
-	private void makeLeavesBlocksPathfindable() {
-		// Make any block with the LEAVES block tag so entities can pathfind through it
+	private static void makeLeavesBlocksPathfindable() {
+		// Make leaves blocks pathfindable for mobs since entities can now pass through them
 		for (Block block : BuiltInRegistries.BLOCK) {
             if (block instanceof LeavesBlock) {
                 LandPathTypeRegistry.register(block, PathType.WALKABLE, PathType.WALKABLE);
