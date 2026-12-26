@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "R": "minecraft:redstone",
+    "C": "minecraft:copper_ingot",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "R",
+    "C",
+    "S"
+  ],
+  "result": {
+    "id": "minecraft:redstone_torch"
+  }
+}
