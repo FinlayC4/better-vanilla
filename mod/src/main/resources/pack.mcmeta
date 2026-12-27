@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "A datapack part of the BetterVanilla fabric mod.",
+    "min_format": 121,
+    "max_format": 121
+  },
+  "filter": {
+    "block": [
+      { "namespace": "^minecraft$", "path": "^recipe/name_tag\\.json$" },
+      { "namespace": "^minecraft$", "path": "^advancement/recipes/.*/name_tag\\.json$" }
+    ]
+  }
+}
