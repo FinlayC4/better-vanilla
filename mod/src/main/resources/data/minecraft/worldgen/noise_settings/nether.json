@@ -29,9 +29,9 @@
                     "alpha": {
                       "type": "minecraft:gradient",
                       "axis": "y",
-                      "from_coordinate": 104,
+                      "from_coordinate": 232,
                       "from_value": 1.0,
-                      "to_coordinate": 128,
+                      "to_coordinate": 256,
                       "to_value": 0.0
                     },
                     "first": 0.9375,
@@ -74,7 +74,7 @@
   "legacy_random_source": true,
   "material_rule": "minecraft:nether",
   "noise": {
-    "height": 128,
+    "height": 256,
     "min_y": 0
   },
   "noise_router": {
@@ -110,9 +110,9 @@
                   "alpha": {
                     "type": "minecraft:gradient",
                     "axis": "y",
-                    "from_coordinate": 104,
+                    "from_coordinate": 232,
                     "from_value": 1.0,
-                    "to_coordinate": 128,
+                    "to_coordinate": 256,
                     "to_value": 0.0
                   },
                   "first": 0.9375,
