@@ -65,9 +65,9 @@ Golden weapons, tools, and armour have been buffed so that they sit between the 
 
 
 ### Food Properties
-The nutrition and saturation food provides has been changed. See the table below for the changes made.
+The nutrition food provides has been changed. See the table below for the changes made.
 
-| Item | Nutrition | Saturation |
+| Item | Nutrition
 |---|---|---|
 | Beef | 2 |
 | Tropical Fish | 2 |
