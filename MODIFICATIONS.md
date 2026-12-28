@@ -67,8 +67,8 @@ Golden weapons, tools, and armour have been buffed so that they sit between the 
 ### Food Properties
 The nutrition food provides has been changed. See the table below for the changes made.
 
-| Item | Nutrition
-|---|---|---|
+| Item | Nutrition |
+|---|---|
 | Beef | 2 |
 | Tropical Fish | 2 |
 | Beetroot | 4 |
