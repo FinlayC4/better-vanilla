@@ -4,14 +4,14 @@ Better Vanilla is a Fabric mod for Minecraft 26.3 that enhances Vanilla Minecraf
 
 ## Key Features
 
-- Expanded overworld underground down to Y -192, with separate layers for each progression ore.
-- Tool requirements for mineral drops changed to enhance progression structure.
-- Expanded nether height and generation to Y 256.
-- Crafting recipes altered to provide more uses to items.
+- Deepened overworld down to Y -192, with separate layers for each progression ore.
 - Gold tier rework, with armour, tools, and weapons buffed so they sit between iron and diamond tier.
+- Expanded nether height and generation to Y 256.
 - Food items rebalanced, with new max stack sizes, nutrition, and saturation values.
-- Chainmail armour is now craftable with iron chain.
 - Players and entities can pass through leaves blocks, changing the dynamic of world traversal and mob AI.
+- Tool requirements for mineral drops changed to enhance progression structure.
+- Crafting recipes altered to provide more uses to items.
+- Chainmail armour is now craftable with iron chain.
 
 ## Credits
 
