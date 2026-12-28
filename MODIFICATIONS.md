@@ -19,10 +19,10 @@ The required tools for acquiring block drops has changed; see below for what is 
 
 | Required Pickaxe | Blocks |
 |---|---|
-| Copper pickaxe or better | • Iron Ore<br>• Deepslate Iron Ore<br>• Iron Block<br>• Raw Iron Block |
-| Iron pickaxe or better | • Lapis Ore<br>• Deepslate Lapis Ore<br>• Lapis Block |
-| Golden pickaxe or better | • Diamond Ore<br>• Deepslate Diamond Ore<br>• Diamond Block<br>• Redstone Ore<br>• Deepslate Redstone Ore<br>• Redstone Block |
-| Diamond pickaxe or better | • Emerald Ore<br>• Deepslate Emerald Ore<br>• Emerald Block |
+| Copper pickaxe or better | Iron Ore<br>Deepslate Iron Ore<br>Iron Block<br>Raw Iron Block |
+| Iron pickaxe or better | Lapis Ore<br>Deepslate Lapis Ore<br>Lapis Block |
+| Golden pickaxe or better | Diamond Ore<br>Deepslate Diamond Ore<br>Diamond Block<br>Redstone Ore<br>Deepslate Redstone Ore<br>Redstone Block |
+| Diamond pickaxe or better | Emerald Ore<br>Deepslate Emerald Ore<br>Emerald Block |
 
 ## Crafting Recipes
 - Chainmail armour is now craftable using iron chain
