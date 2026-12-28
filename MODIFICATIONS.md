@@ -19,10 +19,10 @@ The required tools for acquiring block drops has changed; see below for what is 
 
 | Required Pickaxe | Blocks |
 |---|---|
-| Copper pickaxe or better | Iron Ore, Deepslate Iron Ore, Iron Block, Raw Iron Block |
-| Iron pickaxe or better | Lapis Ore, Deepslate Lapis Ore, Lapis Block |
-| Golden pickaxe or better | Diamond Ore, Deepslate Diamond Ore, Diamond Block,<br>Redstone Ore, Deepslate Redstone Ore, Redstone Block |
-| Diamond pickaxe or better | Emerald Ore, Deepslate Emerald Ore, Emerald Block |
+| Copper pickaxe or better | • Iron Ore<br>• Deepslate Iron Ore<br>• Iron Block<br>• Raw Iron Block |
+| Iron pickaxe or better | • Lapis Ore<br>• Deepslate Lapis Ore<br>• Lapis Block |
+| Golden pickaxe or better | • Diamond Ore<br>• Deepslate Diamond Ore<br>• Diamond Block<br>• Redstone Ore<br>• Deepslate Redstone Ore<br>• Redstone Block |
+| Diamond pickaxe or better | • Emerald Ore<br>• Deepslate Emerald Ore<br>• Emerald Block |
 
 ## Crafting Recipes
 - Chainmail armour is now craftable using iron chain
@@ -62,7 +62,6 @@ Golden weapons, tools, and armour have been buffed so that they sit between the 
 | Golden Chestplate | 336 |
 | Golden Leggings | 315 |
 | Golden Boots | 273 |
-
 
 ### Food Properties
 The nutrition food provides has been changed. See the table below for the changes made.
