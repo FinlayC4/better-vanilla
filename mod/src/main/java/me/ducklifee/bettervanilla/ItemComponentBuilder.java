@@ -2,11 +2,15 @@ package me.ducklifee.bettervanilla;
 
 import net.minecraft.core.component.DataComponentMap;
 import net.minecraft.core.component.DataComponents;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.component.Compostable;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ResolvableInt;
 
 public final class ItemComponentBuilder {
     private final DataComponentMap.Builder components = DataComponentMap.builder();
+
+    private Integer nutrition;
+    private Float saturation;
 
     ItemComponentBuilder() {} // Package-private to prevent external instantiation
 
@@ -31,8 +35,28 @@ public final class ItemComponentBuilder {
         return this;
     }
 
-    public void applyTo(DataComponentMap.Builder builder) {
-        // Add all components to the provided builder
-        builder.addAll(components.build());
+    public ItemComponentBuilder nutrition(int nutrition) {
+        this.nutrition = nutrition;
+        return this;
+    }
+
+    public void applyTo(DataComponentMap.Builder target) {
+        target.addAll(components.build());
+
+        // Prevent setting a food component for no reason
+        if (nutrition == null && saturation == null) {
+            return;
+        }
+
+        FoodProperties old = target.getOrDefault(
+            DataComponents.FOOD,
+            new FoodProperties(0, 0, false)
+        );
+
+        target.set(DataComponents.FOOD, new FoodProperties(
+            nutrition != null ? nutrition : old.nutrition(),
+            saturation != null ? saturation : old.saturation(),
+            old.canAlwaysEat()
+        ));
     }
 }
